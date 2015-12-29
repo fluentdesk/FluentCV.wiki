@@ -1,1 +1,1 @@
-Welcome to the FluentCV wiki!
+Welcome to the HackMyResume wiki!

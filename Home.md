@@ -1,4 +1,5 @@
-Welcome to the HackMyResume wiki!
+Welcome to the **HackMyResume** wiki!
 
 ## Have questions?
-Check out the [FAQ](https://github.com/hacksalot/HackMyResume/blob/master/FAQ.md)
+
+Check out the [**official FAQ**](https://github.com/hacksalot/HackMyResume/blob/master/FAQ.md)

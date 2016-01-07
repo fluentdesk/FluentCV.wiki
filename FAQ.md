@@ -86,3 +86,9 @@ hackmyresume BUILD resume.json -o myoptions.json
 ```
 
 This ability is currently only supported for FRESH resume themes.
+
+## The HackMyResume terminal color scheme is giving me a headache! Can I disable it?
+
+Yes. Use the `--no-color` option to disable terminal colors:
+
+`hackmyresume <somecommand> <someoptions> --no-color`

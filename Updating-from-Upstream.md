@@ -1,4 +1,4 @@
-FluentCV is the corporate-friendly fork of [HackMyResume][hmr]. For now, every HackMyResume release should be followed by an equivalent rebranded release of FluentCV. This document describes how to fetch, merge, and package that release.
+*FluentCV is the corporate-friendly fork of [HackMyResume][hmr]. This document describes how to apply upstream releases of HackMyResume to FluentCV, keeping the two projects synchronized.*
 
 1. These steps should be performed from a command line or shell in the local `FluentCV` folder, every time a new major or minor HackMyResume version is released.
 

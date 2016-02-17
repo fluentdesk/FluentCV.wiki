@@ -8,12 +8,14 @@
 
 4. Run `git merge hacksalot/master` to merge the updates.
 
-5. Resolve any merge conflicts.
+5. Resolve any merge conflicts. Run `git status` to view merge conflicts and `git add` or `git rm` to mark them resolved as usual. Most of these will boil down to renaming `HackMyResume` to `FluentCV`.
 
-    1. Run `git status` to view merge conflicts and `git add` or `git rm` to mark them resolved as usual. Most of these will boil down to renaming `HackMyResume` to `FluentCV`.
+6. Run `git commit -m "blah"` to commit all changes.
 
-    2. When all merge conflicts are resolved, or if there were no merge conflicts, go on to Step 5.
+7. Run `git push --follow-tags` to push updates to GitHub.
 
-5. Run `git push --follow-tags` to push updates to GitHub.
+8. Copy release notes from each HackMyResume release to the corresponding FluentCV release, manually or with the help of a tool.
+
+9. Run `npm publish` to update the FluentCV release on NPM.
 
 [hmr]: https://github.com/hacksalot/HackMyResume
